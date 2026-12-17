@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kento Nishi's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 611, Total Commits  (last year) : 1412, Total PRs: 187, Total Issues: 76, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 611, Total Commits  (last year) : 1413, Total PRs: 187, Total Issues: 76, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 22.604688471098232;
+        stroke-dashoffset: 22.60237558244635;
       }
     }
   
